@@ -28,3 +28,4 @@ debug.log
 .idea/
 /dist/*
 *.tsbuildinfo
+**/.kilo

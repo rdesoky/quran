@@ -1,3 +1,5 @@
+@use "@/vars" as *;
+
 #AudioPlayerPopup,
 #PlayPrompt,
 #SettingsPopup {
@@ -8,32 +10,32 @@
 	.ReciterButton {
 		display: inline-block;
 		position: absolute;
-		width: 90px;
-		min-height: 90px;
+		width: $btnSizeReciter;
+		min-height: $btnSizeReciter;
 		text-align: center;
-		padding: 5px;
+		padding: $paddingSm;
 		margin: 0;
-		border-radius: 10px;
+		border-radius: $radius2xl;
 		transition: background-color 0.3s, left 0.4s, top 0.4s;
 
 		&:hover {
-			background-color: #444;
+			background-color: $surfaceBgCard;
 		}
 
 		&.Selected {
-			background-color: #666;
+			background-color: $surfaceBgHover;
 			cursor: default;
 		}
 
 		vertical-align: top;
 		cursor: pointer;
-		font-size: 12px;
+		font-size: $fontSizeSm;
 	}
 
 	.ReciterIcon {
 		// float: right;
 		width: auto;
-		height: 50px;
+		height: $reciterIconLg;
 	}
 
 	.ModalContent {
@@ -57,9 +59,9 @@
 		//     }
 		// }
 		.ReciterIcon {
-			width: 50px;
-			height: 50px;
-			border-radius: 10px;
+			width: $reciterIconLg;
+			height: $reciterIconLg;
+			border-radius: $radius2xl;
 		}
 	}
 }
@@ -78,32 +80,32 @@
 		flex-grow: 1;
 
 		img {
-			margin: 10px;
-			height: 30px !important;
-			width: 30px !important;
-			border-radius: 15px !important;
+			margin: $marginLg;
+			height: $avatarSm !important;
+			width: $avatarSm !important;
+			border-radius: $radiusCircleSm !important;
 		}
 	}
 
 	.PlayPrompt & {
 		display: flex;
 		justify-content: space-around;
-		gap: 6px;
+		gap: $gap6;
 
 		.CommandButton {
-			padding: 5px;
-			font-size: 16px !important;
+			padding: $paddingSm;
+			font-size: $fontSizeLg !important;
 			// border-radius: 10px;
-			min-width: 35px;
-			background-color: #444;
+			min-width: $chartHeight;
+			background-color: $surfaceBgCard;
 			// margin: 0 2px;
 
 			.CommandLabel {
-				padding: 0 10px 0 0;
+				padding: 0 $paddingLg 0 0;
 				text-align: initial;
 
 				[lang="ar"] & {
-					padding: 0 0 0 10px;
+					padding: 0 0 0 $paddingLg;
 				}
 			}
 		}
@@ -136,11 +138,11 @@
 
 .PlayPrompt {
 	display: flex;
-	margin-top: 5px;
-	padding-top: 5px;
+	margin-top: $marginSm;
+	padding-top: $paddingSm;
 	align-items: center;
-	gap: 6px;
-	border-top: solid 1px #666;
+	gap: $gap6;
+	border-top: solid 1px $borderMuted;
 
 	.PlayerButtons {
 		flex-grow: 1;
@@ -148,7 +150,7 @@
 
 	.CommandButton {
 		svg {
-			width: 25px;
+			width: $minButtonWidth;
 		}
 	}
 
@@ -156,6 +158,6 @@
 
 #PlayPrompt {
 	td:first-child {
-		border-inline-end: solid 1px #666;
+		border-inline-end: solid 1px $borderMuted;
 	}
 }

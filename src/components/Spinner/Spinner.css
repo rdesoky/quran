@@ -1,19 +1,19 @@
 .Spinner {
 	display: inline-block;
-	width: 64px;
-	height: 64px;
+	width: var(--spinner-size, 64px);
+	height: var(--spinner-size, 64px);
 }
 .Spinner div {
 	box-sizing: border-box;
 	display: block;
 	position: absolute;
-	width: 51px;
-	height: 51px;
-	margin: 6px;
-	border: 6px solid #fff;
-	border-radius: 50%;
+	width: var(--spinner-inner-size, 51px);
+	height: var(--spinner-inner-size, 51px);
+	margin: var(--space-6, 6px);
+	border: var(--space-6, 6px) solid var(--color-white, #fff);
+	border-radius: var(--radius-full, 50%);
 	animation: Spinner 1.2s cubic-bezier(0.5, 0, 0.5, 1) infinite;
-	border-color: #888 transparent transparent transparent;
+	border-color: var(--border-strong, #888) transparent transparent transparent;
 }
 .Spinner div:nth-child(1) {
 	animation-delay: -0.45s;

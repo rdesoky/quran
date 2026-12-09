@@ -21,14 +21,14 @@
 	position: absolute;
 	top: 0px;
 	left: 0px;
-	width: 50px;
-	height: 50px;
-	color: white;
-	font-size: 18px;
+	width: $navbarWidth;
+	height: $navbarWidth;
+	color: $textPrimary;
+	font-size: $fontSizeXl;
 
 	// padding: 10px 15px;
 	&:hover {
-		background-color: #666;
+		background-color: $surfaceBgHover;
 	}
 
 }
@@ -43,15 +43,15 @@
 .ModalContent {
 	display: flex;
 	flex-direction: column;
-	height: calc(100% - 50px); //default height
-	max-height: calc(100% - 50px);
+	height: calc(100% - #{$footerHeight}); //default height
+	max-height: calc(100% - #{$footerHeight});
 
 
 	pointer-events: all;
 	position: absolute;
 	right: 0;
 	// padding: 0 15px 0 15px;
-	box-shadow: 0 0px 15px 0px rgba(17, 17, 17, 0.35);
+	box-shadow: $shadowModal;
 	background-color: $popupBgColor;
 
 	#TafseerPopup &,
@@ -72,7 +72,7 @@
 	}
 
 
-	color: white;
+	color: $textPrimary;
 	box-sizing: border-box;
 	// max-height: 100%;
 
@@ -94,20 +94,20 @@
 	.Title {
 		display: flex;
 		flex-direction: row;
-		gap: 2px;
+		gap: $gapXs;
 
 		#ExercisePopup & {
 			flex-direction: column;
 			align-items: stretch;
 
 			.ButtonsBar {
-				padding: 5px 0;
+				padding: $paddingSm 0;
 			}
 		}
 
 		.TitleNote {
-			font-size: 11px;
-			line-height: 11px;
+			font-size: $fontSize11;
+			line-height: $fontSize11;
 			text-align: center;
 			white-space: nowrap;
 			text-overflow: ellipsis;
@@ -121,7 +121,7 @@
 			justify-content: stretch;
 			// margin: 0 -6px;
 			// padding: 0 3px;
-			gap: 3px;
+			gap: $gapSm;
 		}
 
 		.TypingConsole {
@@ -131,11 +131,11 @@
 		flex-wrap: nowrap;
 		align-items: center;
 		// padding: 0 0px 0 50px;
-		padding-right: 6px;
+		padding-right: $space6;
 		padding-left: 53px;
-		background-color: #111;
-		border-bottom: solid 1px #444;
-		min-height: 50px;
+		background-color: var(--color-gray-950, #111);
+		border-bottom: solid 1px $borderDefault;
+		min-height: $btnHeight2xl;
 		position: relative;
 
 		.PlayerButtons {
@@ -143,12 +143,12 @@
 		}
 
 		button {
-			font-size: 13px;
+			font-size: $fontSize13;
 
 			// min-width: 50px;
 			// height: 40px;
 			svg {
-				font-size: 18px;
+				font-size: $fontSizeXl;
 			}
 
 			// margin: 0 4px;
@@ -163,16 +163,16 @@
 	.PopupBody {
 		overflow-y: auto;
 		overflow-x: hidden;
-		padding: 8px;
+		padding: $paddingMd;
 
 		.ButtonsBar {
-			margin: 10px 0;
+			margin: $marginLg 0;
 		}
 	}
 
 	.OptionRow {
-		padding: 5px 0;
-		margin: 5px 0 10px;
+		padding: $paddingSm 0;
+		margin: $marginSm 0 $marginLg;
 
 		// text-align: center;
 		label {
@@ -181,7 +181,7 @@
 
 			>span {
 				display: inline-block;
-				margin: 0 12px;
+				margin: 0 $space12;
 				min-width: 100px;
 				width: 36%;
 				text-align: right;
@@ -201,7 +201,7 @@
 		}
 
 		svg {
-			font-size: 25px;
+			font-size: $fontSize4xl;
 		}
 	}
 
@@ -210,7 +210,7 @@
 			display: inline-block;
 		}
 
-		margin: 10px 0;
+		margin: $marginLg 0;
 	}
 
 	.FieldLabel {
@@ -221,7 +221,7 @@
 			text-align: left;
 		}
 
-		padding: 0 10px;
+		padding: 0 $paddingLg;
 		box-sizing: border-box;
 	}
 
@@ -231,17 +231,17 @@
 
 		input {
 			width: 100%;
-			color: white;
+			color: $textPrimary;
 			border: none;
-			font-size: 25px;
-			background-color: #ffffff30;
+			font-size: $fontSize4xl;
+			background-color: $inputBgColor;
 			vertical-align: middle;
 		}
 	}
 
 	.FieldAction {
 		width: 23%;
-		padding: 0 10px;
+		padding: 0 $paddingLg;
 		box-sizing: border-box;
 	}
 
@@ -252,40 +252,40 @@
 
 	.FieldAction {
 		button {
-			background-color: #666;
+			background-color: $surfaceBgHover;
 			border: none;
-			color: white;
-			padding: 5px 15px;
-			font-size: 17px;
+			color: $textPrimary;
+			padding: $paddingSm $paddingXl;
+			font-size: $fontSize17;
 			vertical-align: middle;
 
 			&:hover {
-				background-color: #111;
+				background-color: $surfaceBgActive;
 			}
 		}
 	}
 
 	.CancelButton {
-		font-size: 24px;
+		font-size: $fontSize3xl;
 	}
 
 	.CommandsList {
 		text-align: center;
 		direction: ltr;
-		padding: 25px 0;
+		padding: $space25 0;
 
 		button {
-			width: 80px;
-			height: 80px !important;
+			width: $btnSizeSquare;
+			height: $btnSizeSquare !important;
 			position: relative;
-			font-size: 25px;
-			border-radius: 6px;
-			margin: 3px;
+			font-size: $fontSize4xl;
+			border-radius: $radiusLg;
+			margin: $space3;
 
 			// margin: 1px;
 			// background-color: #444;
 			.CommandLabel {
-				font-size: 12px;
+				font-size: $fontSizeSm;
 			}
 
 			.ReciterIcon {
@@ -303,7 +303,7 @@
 
 	#SearchHistory {
 		direction: rtl;
-		padding: 5px 0;
+		padding: $paddingSm 0;
 		white-space: nowrap;
 		overflow-y: hidden;
 		overflow-x: auto;
@@ -311,20 +311,20 @@
 		height: 44px;
 
 		button {
-			font-size: 15px;
-			padding: 3px 5px;
-			border: solid 1px silver;
-			margin: 0 3px;
+			font-size: $fontSizeMd;
+			padding: $space3 $paddingSm;
+			border: solid 1px $borderSilver;
+			margin: 0 $space3;
 		}
 	}
 
 	.link {
 		cursor: pointer;
-		padding: 5px;
+		padding: $paddingSm;
 
 		&:hover {
-			color: #ffffaa;
-			background-color: #666;
+			color: $textHighlight;
+			background-color: $surfaceBgHover;
 		}
 
 		* {
@@ -341,19 +341,19 @@
 			direction: rtl;
 		}
 
-		color: cyan;
-		background-color: #444;
-		border-radius: 5px;
+		color: $textInfo;
+		background-color: $surfaceBgCard;
+		border-radius: $radiusMd;
 		// display: inline-block;
 		min-width: 100px;
 		// text-align: left;
-		padding: 0 5px;
+		padding: 0 $paddingSm;
 	}
 
 	.ResultsInfo {
-		color: yellow;
-		height: 35px;
-		line-height: 30px;
+		color: $textGold;
+		height: $chartHeight;
+		line-height: $btnHeightMd;
 	}
 
 	.ResultsList {
@@ -366,13 +366,13 @@
 		// overflow: auto;
 		.MoreResults {
 			width: 100%;
-			background-color: #888;
-			padding: 10px;
-			color: #111;
+			background-color: $maskedVerseBackground;
+			padding: $paddingLg;
+			color: $colorGray950;
 			cursor: pointer;
 
 			&:hover {
-				background-color: #ddd;
+				background-color: $colorGray100;
 			}
 		}
 
@@ -387,42 +387,42 @@
 			}
 
 			// text-align: right;
-			font-size: 16px;
-			line-height: 25px;
+			font-size: $fontSizeLg;
+			line-height: $fontSize4xl;
 
 			.hiword {
-				color: yellow;
+				color: $textGold;
 			}
 
-			padding: 5px 0;
-			border-bottom: solid 1px #444;
+			padding: $paddingSm 0;
+			border-bottom: solid 1px $borderDefault;
 
 			&:last-child {
 				border-bottom: none;
 			}
 
 			&:hover {
-				background-color: #333;
+				background-color: $surfaceBg;
 			}
 
 			svg {
-				padding: 0 10px;
+				padding: 0 $paddingLg;
 				pointer-events: initial;
 
 				&:hover {
-					background-color: #111 !important;
+					background-color: $surfaceBgActive !important;
 				}
 			}
 		}
 	}
 
 	a {
-		color: white;
+		color: $textPrimary;
 		text-decoration: none;
 	}
 
 	.TafseerVerse {
-		color: yellow;
+		color: $textGold;
 
 		// white-space: normal;
 		.VerseText {
@@ -444,14 +444,14 @@
 			white-space: nowrap;
 			overflow: hidden;
 			text-overflow: ellipsis;
-			padding: 9px;
+			padding: $space9;
 			box-sizing: border-box;
-			height: 50px;
+			height: $navbarWidth;
 		}
 
 		.ButtonsBar {
 			flex-grow: 0 !important;
-			min-width: 50px;
+			min-width: $navbarWidth;
 		}
 	}
 
@@ -460,7 +460,7 @@
 		bottom: 0;
 		left: 0;
 		right: 0;
-		background-color: #111;
+		background-color: var(--color-gray-950, #111);
 		// padding: 10px 5px 0;
 		pointer-events: fill;
 
@@ -487,7 +487,7 @@
 		overflow-x: hidden;
 
 		>span {
-			line-height: 35px;
+			line-height: $chartHeight;
 		}
 
 		.ButtonsBar {
@@ -495,7 +495,7 @@
 
 			.CommandButton {
 				span {
-					font-size: 12px;
+					font-size: $fontSizeSm;
 				}
 			}
 		}
@@ -505,45 +505,45 @@
 			// min-width: 60px;
 			// padding: 0 5px;
 			// margin: 0;
-			font-size: 20px;
-			background-color: #222;
-			border-radius: 10px 10px 0 0;
+			font-size: $fontSize2xl;
+			background-color: $surfaceBgSubtle;
+			border-radius: $radius2xl $radius2xl 0 0;
 			display: flex;
 			flex-wrap: wrap;
 			align-items: center;
 			justify-content: center;
 
 			&.active {
-				color: white;
-				background-color: #444;
+				color: $textPrimary;
+				background-color: $surfaceBgCard;
 			}
 
 			&:hover {
-				color: white;
+				color: $textPrimary;
 			}
 
 			span {
 				display: inline-block;
-				margin: 0 0 0 5px;
+				margin: 0 0 0 $marginSm;
 
 				[lang="ar"] & {
-					margin: 0 5px 0 0;
+					margin: 0 $marginSm 0 0;
 				}
 
-				font-size: 16px;
+				font-size: $fontSizeLg;
 			}
 
 			// &.CommandButton {
 			//     // height: auto !important;
 			// }
 			svg {
-				font-size: 15px;
+				font-size: $fontSizeMd;
 			}
 		}
 	}
 
 	.TypingConsole {
-		height: 50px;
+		height: $navbarWidth;
 	}
 
 	#AKeyboard {
@@ -566,7 +566,7 @@
 	// }
 
 	#VerseToTest {
-		font-size: 25px;
+		font-size: $fontSize4xl;
 	}
 
 	.Correct {
@@ -599,30 +599,30 @@
 	//     }
 	.TafseerText {
 		// clear: both;
-		font-size: 20px;
+		font-size: $fontSize2xl;
 	}
 }
 
 .TypingConsole {
 	direction: rtl;
-	padding: 10px;
+	padding: $paddingLg;
 	min-height: 32px;
-	border: solid 1px #444;
-	margin: 6px;
-	font-size: 24px;
+	border: solid 1px $borderDefault;
+	margin: $space6;
+	font-size: $fontSize3xl;
 	line-height: 32px;
 	overflow: auto;
 	position: relative;
 	height: calc(100vh - 255px); // subtract keyboard and header height
 
 	&.empty {
-		color: #666;
+		color: $textDisabled;
 	}
 
 	.TypingCursor {
 		display: inline-block;
 		width: 2px;
-		background-color: #ffffff66;
+		background-color: $cursorBgColor;
 		height: 26px;
 		vertical-align: top;
 	}
@@ -630,27 +630,27 @@
 	.ClearButton {
 		position: absolute;
 		// right: 10px;
-		top: 10px;
-		color: #999;
+		top: $space10;
+		color: $clearButtonColor;
 		// [dir="rtl"] & {
-		left: 10px;
+		left: $space10;
 		right: auto;
 
 		// }
 		&:hover {
-			color: white;
+			color: $textPrimary;
 		}
 	}
 }
 
 .TrackDuration {
 	display: flex;
-	margin: 0 5px;
+	margin: 0 $marginSm;
 	align-items: center;
 }
 
 .BookmarkRow {
-	border-bottom: solid 1px #444;
+	border-bottom: solid 1px $borderDefault;
 
 	&:last-child {
 		border-bottom: none;
@@ -659,18 +659,18 @@
 
 .ParaId {
 	display: inline-block;
-	background-color: #444;
+	background-color: $surfaceBgCard;
 	text-align: center;
-	padding: 0 4px;
-	margin: 0 5px 0 0;
+	padding: 0 $space4;
+	margin: 0 $marginSm 0 0;
 
 	[lang="ar"] & {
-		margin: 0 0 0 5px;
+		margin: 0 0 0 $marginSm;
 	}
 
 	&.Chapter {
-		padding: 1px 3px;
-		border-radius: 12px;
+		padding: 1px $space3;
+		border-radius: $radius3xl;
 		float: right;
 		min-width: 20px;
 
@@ -682,13 +682,13 @@
 	&.Verse {
 		float: left;
 		min-width: 20px;
-		font-size: 13px;
-		border-radius: 4px;
+		font-size: $fontSize13;
+		border-radius: $radiusSm;
 		background-color: $selectionBgColor;
-		color: #111;
+		color: $selectionTextColor;
 
 		.DarkTheme & {
-			color: white;
+			color: $textPrimary;
 			background-color: $selectionBgColorDark;
 		}
 
@@ -699,31 +699,31 @@
 }
 
 .ResultsGroup {
-	border-top: solid 1px #444;
-	background-color: #222;
+	border-top: solid 1px $borderDefault;
+	background-color: $surfaceBgSubtle;
 
 	button {
 		text-align: initial;
 		margin: 0;
-		padding: 8px 2px;
+		padding: $paddingMd $space2;
 	}
 
 	.ResultsGroupHeader {
 		display: block;
 		width: 100%;
-		font-size: 15px;
+		font-size: $fontSizeMd;
 
 		&:hover {
-			color: cyan;
+			color: $textInfo;
 		}
 	}
 
 	&.Expanded {
-		background-color: #111;
+		background-color: $surfaceBgActive;
 
 		.ResultsGroupHeader {
-			color: cyan;
-			padding-bottom: 5px;
+			color: $textInfo;
+			padding-bottom: $paddingSm;
 		}
 
 		.ResultsGroupList {
@@ -733,20 +733,20 @@
 
 	.ResultsGroupList {
 		display: none;
-		padding: 0 0 0 20px;
+		padding: 0 0 0 $space20;
 
 		[lang="ar"] & {
-			padding: 0 20px 0 0;
+			padding: 0 $space20 0 0;
 		}
 	}
 }
 
 #SearchViewToggler {
-	border: solid 1px #666;
-	font-size: 16px;
+	border: solid 1px $borderMuted;
+	font-size: $fontSizeLg;
 	// float: right;
-	padding: 3px 12px;
-	border-radius: 4px;
+	padding: $space3 $space12;
+	border-radius: $radiusSm;
 	// margin: 0 5px 0 0;
 
 	[lang="ar"] & {
@@ -756,10 +756,10 @@
 	}
 
 	&.active {
-		background-color: #444;
+		background-color: $surfaceBgCard;
 
 		&:hover {
-			background-color: #666;
+			background-color: $surfaceBgHover;
 		}
 	}
 }
@@ -768,18 +768,18 @@
 	.CommandsList {
 		display: flex;
 		flex-direction: column;
-		gap: 8px;
-		padding: 15px 0;
+		gap: $gapLg;
+		padding: $paddingXl 0;
 
 		button {
 			display: flex;
 			align-items: center;
-			gap: 10px;
+			gap: $gapXl;
 			width: 100% !important;
 			height: auto !important;
-			padding: 12px 16px;
-			font-size: 18px;
-			border-radius: 6px;
+			padding: $space12 $space16;
+			font-size: $fontSizeXl;
+			border-radius: $radiusLg;
 			text-align: left;
 
 			[lang="ar"] & {

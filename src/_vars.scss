@@ -1,41 +1,222 @@
-$appBgColor: #222;
-$appBgColorDk: #111;
-$appHeaderBgColor: #282c34;
+/* Design Tokens - Colors, Sizes, Margins & Spacing */
 
-$goodHifzBg: rgba(0, 128, 0, 0.15);
-$goodHifzText: greenyellow;
+// App & Surface Colors
+$appBgColor: var(--app-bg, #222);
+$appBgColorDk: var(--app-bg-dark, #111);
+$appHeaderBgColor: var(--app-header-bg, #282c34);
 
-$weakHifzBg: rgba(177, 0, 0, 0.15);
-$weekHifzText: #ff8c8c;
+$surfaceBg: var(--surface-bg, #333);
+$surfaceBgCard: var(--surface-bg-card, #444);
+$surfaceBgHover: var(--surface-bg-hover, #666);
+$surfaceBgActive: var(--surface-bg-active, #111);
+$surfaceBgSubtle: var(--surface-bg-subtle, #222);
 
-$fairHifzBg: rgba(189, 145, 0, 0.2);
-$fairHifzText: #ffd900;
-$chartHeight: 35px;
-$hifzRowHeight: 72px;
+$popupBgColor: var(--popup-bg, #111111e6);
+$popupBgElevated: var(--popup-bg-elevated, #333);
+$exerciseBgColor: var(--exercise-bg, #111111f2);
+$messageboxBgColor: var(--messagebox-bg, #222);
+$toastBgColor: var(--toast-bg, #000000c2);
 
-$PageThumbColor: rgba(170, 170, 170, 0.25);
+// Status & Hifz Colors
+$goodHifzBg: var(--hifz-good-bg, rgba(0, 128, 0, 0.15));
+$goodHifzText: var(--hifz-good-text, greenyellow);
+$goodHifzBorder: var(--hifz-good-border, rgb(0, 90, 0));
+$goodHifzChart: var(--hifz-good-chart, rgb(70, 142, 58));
 
-$headerHeight: 25px;
-$footerHeight: 50px;
-$navbarWidth: 50px;
-$headerButtonWidth: 50px;
+$weakHifzBg: var(--hifz-weak-bg, rgba(177, 0, 0, 0.15));
+$weekHifzText: var(--hifz-weak-text, #ff8c8c);
+$weakHifzBorder: var(--hifz-weak-border, brown);
+$weakHifzChart: var(--hifz-weak-chart, rgb(155, 82, 82));
 
-$minButtonWidth: 25px;
+$fairHifzBg: var(--hifz-fair-bg, rgba(189, 145, 0, 0.2));
+$fairHifzText: var(--hifz-fair-text, #ffd900);
+$fairHifzBorder: var(--hifz-fair-border, rgb(121, 86, 0));
+$fairHifzChart: var(--hifz-fair-chart, #be9518);
 
-$selectionBgColor: #c8ccf0;
-$selectionBgColorDark: rgb(38, 93, 138);
+$noHifzBorder: var(--hifz-none-border, rgb(0, 109, 182));
 
-$wrongTextColor: #f33;
-$correctTextColor: greenyellow;
-$popupBgColor: #111111e6;
-$exerciseBgColor: #111111f2;
+$wrongTextColor: var(--status-wrong, #f33);
+$correctTextColor: var(--status-correct, greenyellow);
 
-//TODO: duplicate with Page.scss
-$selectionBgColor: #c8ccf0;
-$selectionBgColorDark: rgb(38, 93, 138);
+// Palette / Grayscale Colors
+$colorBlack: var(--color-black, #000);
+$colorGray950: var(--color-gray-950, #111);
+$colorGray900: var(--color-gray-900, #222);
+$colorGray850: var(--color-gray-850, #282c34);
+$colorGray800: var(--color-gray-800, #333);
+$colorGray700: var(--color-gray-700, #444);
+$colorGray650: var(--color-gray-650, #434343);
+$colorGray600: var(--color-gray-600, #555);
+$colorGray500: var(--color-gray-500, #666);
+$colorGray400: var(--color-gray-400, #777);
+$colorGray300: var(--color-gray-300, #888);
+$colorGray200: var(--color-gray-200, #aaa);
+$colorGray150: var(--color-gray-150, #bbb);
+$colorGray100: var(--color-gray-100, #ddd);
+$colorSilver: var(--color-silver, silver);
+$colorWhite: var(--color-white, #ffffff);
 
-$maskedVerseBackground: #888;
-$maskedVerseBackgroundDark: #555;
+// Borders
+$borderSubtle: var(--border-subtle, #222);
+$borderDefault: var(--border-default, #444);
+$borderLight: var(--border-light, #555);
+$borderMuted: var(--border-muted, #666);
+$borderMedium: var(--border-medium, #777);
+$borderStrong: var(--border-strong, #888);
+$borderPopup: var(--border-popup, #aaa);
+$borderSilver: var(--border-silver, silver);
 
-$maskBackground: rgba(153, 153, 153, 0.98);
-$maskBackgroundDark: #666;
+// Typography Colors
+$textPrimary: var(--text-primary, #ffffff);
+$textSecondary: var(--text-secondary, #ddd);
+$textMuted: var(--text-muted, #bbb);
+$textDim: var(--text-dim, #777);
+$textDisabled: var(--text-disabled, #666);
+$textVerse: var(--text-verse, rgb(207, 207, 0));
+$textGold: var(--text-gold, yellow);
+$textHighlight: var(--text-highlight, #ffffaa);
+$textLink: var(--text-link, #61dafb);
+$textInfo: var(--text-info, cyan);
+$textFocus: var(--text-focus, #aaffff);
+
+// Pie & Chart Colors
+$partPieStroke: var(--part-pie-stroke, #a7b9e4);
+
+// Selection, Mask & Page Colors
+$PageThumbColor: var(--page-thumb-color, rgba(170, 170, 170, 0.25));
+$selectionBgColor: var(--selection-bg, #c8ccf0);
+$selectionBgColorDark: var(--selection-bg-dark, rgb(38, 93, 138));
+$selectionTextColor: var(--selection-text, #111);
+
+$maskedVerseBackground: var(--masked-verse-bg, #888);
+$maskedVerseBackgroundDark: var(--masked-verse-bg-dark, #555);
+
+$maskBackground: var(--mask-bg, rgba(153, 153, 153, 0.98));
+$maskBackgroundDark: var(--mask-bg-dark, #666);
+
+// Input & Cursor Colors
+$inputBgColor: var(--input-bg, #ffffff30);
+$cursorBgColor: var(--cursor-bg, #ffffff66);
+$clearButtonColor: var(--clear-button-color, #999);
+
+// Shadows
+$shadowPopup: var(--shadow-popup, 0px 2px 10px 1px rgba(0, 0, 0, 0.5));
+$shadowMessageBox: var(--shadow-messagebox, 0px 2px 15px 1px rgba(0, 0, 0, 0.5));
+$shadowSidebar: var(--shadow-sidebar, 5px 0px 10px 0px rgba(0, 0, 0, 0.35));
+$shadowHeader: var(--shadow-header, 0px 4px 11px 0px rgba(0, 0, 0, 0.35));
+$shadowFooter: var(--shadow-footer, 0px -4px 11px 0px rgba(0, 0, 0, 0.35));
+$shadowModal: var(--shadow-modal, 0 0px 15px 0px rgba(17, 17, 17, 0.35));
+
+// Layout Sizes
+$headerHeight: var(--header-height, 25px);
+$footerHeight: var(--footer-height, 50px);
+$navbarWidth: var(--navbar-width, 50px);
+$headerButtonWidth: var(--header-button-width, 50px);
+$sidebarWidth: var(--sidebar-width, 50px);
+$sidebarWidthExpanded: var(--sidebar-width-expanded, 240px);
+$minButtonWidth: var(--min-button-width, 25px);
+$chartHeight: var(--chart-height, 35px);
+$hifzRowHeight: var(--hifz-row-height, 72px);
+
+// Component Sizes
+$btnHeightSm: var(--btn-height-sm, 25px);
+$btnHeightMd: var(--btn-height-md, 30px);
+$btnHeightLg: var(--btn-height-lg, 35px);
+$btnHeightXl: var(--btn-height-xl, 40px);
+$btnHeight2xl: var(--btn-height-2xl, 50px);
+$btnSizeSquare: var(--btn-size-square, 80px);
+$btnSizeReciter: var(--btn-size-reciter, 90px);
+$closeBtnSize: var(--close-btn-size, 30px);
+$avatarSm: var(--avatar-sm, 30px);
+$avatarMd: var(--avatar-md, 50px);
+$avatarLg: var(--avatar-lg, 70px);
+$reciterIconSize: var(--reciter-icon-size, 40px);
+$reciterIconLg: var(--reciter-icon-lg, 50px);
+$scrollbarWidth: var(--scrollbar-width, 16px);
+$scrollbarThumbHeight: var(--scrollbar-thumb-height, 56px);
+$spinnerSize: var(--spinner-size, 64px);
+$spinnerInnerSize: var(--spinner-inner-size, 51px);
+
+// Font Sizes
+$fontSize2xs: var(--font-size-2xs, 9px);
+$fontSizeXs: var(--font-size-xs, 10px);
+$fontSize11: var(--font-size-11, 11px);
+$fontSizeSm: var(--font-size-sm, 12px);
+$fontSize13: var(--font-size-13, 13px);
+$fontSizeBase: var(--font-size-base, 14px);
+$fontSizeMd: var(--font-size-md, 15px);
+$fontSizeLg: var(--font-size-lg, 16px);
+$fontSize17: var(--font-size-17, 17px);
+$fontSizeXl: var(--font-size-xl, 18px);
+$fontSize2xl: var(--font-size-2xl, 20px);
+$fontSize22: var(--font-size-22, 22px);
+$fontSize3xl: var(--font-size-3xl, 24px);
+$fontSize4xl: var(--font-size-4xl, 25px);
+$fontSize5xl: var(--font-size-5xl, 30px);
+$fontSizeIconLg: var(--font-size-icon-lg, 50px);
+
+// Border Radii
+$radiusXs: var(--radius-xs, 3px);
+$radiusSm: var(--radius-sm, 4px);
+$radiusMd: var(--radius-md, 5px);
+$radiusLg: var(--radius-lg, 6px);
+$radiusXl: var(--radius-xl, 8px);
+$radius2xl: var(--radius-2xl, 10px);
+$radius3xl: var(--radius-3xl, 12px);
+$radiusCircleSm: var(--radius-circle-sm, 15px);
+$radiusCircleMd: var(--radius-circle-md, 16px);
+$radiusCircleLg: var(--radius-circle-lg, 20px);
+$radiusCircleXl: var(--radius-circle-xl, 25px);
+$radiusCircle2xl: var(--radius-circle-2xl, 35px);
+$radiusFull: var(--radius-full, 50%);
+$radiusPill: var(--radius-pill, 9999px);
+
+// Spacing Scale
+$space1: var(--space-1, 1px);
+$space2: var(--space-2, 2px);
+$space3: var(--space-3, 3px);
+$space4: var(--space-4, 4px);
+$space5: var(--space-5, 5px);
+$space6: var(--space-6, 6px);
+$space8: var(--space-8, 8px);
+$space9: var(--space-9, 9px);
+$space10: var(--space-10, 10px);
+$space12: var(--space-12, 12px);
+$space14: var(--space-14, 14px);
+$space15: var(--space-15, 15px);
+$space16: var(--space-16, 16px);
+$space20: var(--space-20, 20px);
+$space25: var(--space-25, 25px);
+$space40: var(--space-40, 40px);
+$space50: var(--space-50, 50px);
+
+// Margins
+$margin2xs: var(--margin-2xs, 2px);
+$marginXs: var(--margin-xs, 4px);
+$marginSm: var(--margin-sm, 5px);
+$marginMd: var(--margin-md, 8px);
+$marginLg: var(--margin-lg, 10px);
+$margin14: var(--margin-14, 14px);
+$marginXl: var(--margin-xl, 15px);
+$margin2xl: var(--margin-2xl, 20px);
+$margin3xl: var(--margin-3xl, 25px);
+
+// Paddings
+$padding2xs: var(--padding-2xs, 2px);
+$paddingXs: var(--padding-xs, 4px);
+$paddingSm: var(--padding-sm, 5px);
+$paddingMd: var(--padding-md, 8px);
+$paddingLg: var(--padding-lg, 10px);
+$paddingXl: var(--padding-xl, 15px);
+$padding2xl: var(--padding-2xl, 20px);
+$padding3xl: var(--padding-3xl, 25px);
+
+// Gaps
+$gap2xs: var(--gap-2xs, 1px);
+$gapXs: var(--gap-xs, 2px);
+$gapSm: var(--gap-sm, 3px);
+$gap4: var(--gap-4, 4px);
+$gapMd: var(--gap-md, 5px);
+$gap6: var(--gap-6, 6px);
+$gapLg: var(--gap-lg, 8px);
+$gapXl: var(--gap-xl, 10px);
