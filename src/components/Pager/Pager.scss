@@ -45,9 +45,9 @@
 		pointer-events: none;
 		right: 0;
 		left: 0;
-		top: 25px;
-		height: 25px;
-		line-height: 25px;
+		top: $headerHeight;
+		height: $headerHeight;
+		line-height: $headerHeight;
 		z-index: 1;
 
 		.narrow & {
@@ -57,10 +57,10 @@
 		.NavButton {
 			pointer-events: fill;
 			width: $headerButtonWidth;
-			font-size: 22px;
+			font-size: $fontSize22;
 			opacity: 0.5;
 			text-align: center;
-			padding: 0 10px;
+			padding: 0 $paddingLg;
 
 			&.NavPgDown,
 			&.NavPgUp {
@@ -98,8 +98,8 @@
 	// gap: 6px;
 	// flex-wrap: wrap;
 	// flex-wrap: nowrap;
-	color: #bbb;
-	background-color: #444;
+	color: $textMuted;
+	background-color: var(--header-footer-bg, #444);
 	transition: background-color 0.5s;
 	// width: 100%;
 	z-index: 3;
@@ -107,7 +107,7 @@
 
 
 .PagerHeader {
-	box-shadow: 0px 4px 11px 0px rgba(0, 0, 0, 0.35);
+	box-shadow: $shadowHeader;
 	top: 0;
 	bottom: auto;
 	height: $headerHeight;
@@ -119,7 +119,7 @@
 	bottom: 0;
 	text-align: center;
 	justify-content: center;
-	box-shadow: 0px -4px 11px 0px rgba(0, 0, 0, 0.35);
+	box-shadow: $shadowFooter;
 }
 
 .HeaderCommands {
@@ -134,7 +134,7 @@
 		height: 100%;
 
 		svg {
-			height: calc($headerHeight - 6px);
+			height: calc(#{$headerHeight} - #{$space6});
 		}
 	}
 }
