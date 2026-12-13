@@ -1,11 +1,22 @@
 <!DOCTYPE html>
 <html lang="en">
 	<head>
-		<meta http-equiv="refresh" content="0;URL='/muslim-web/'" />
 		<meta charset="UTF-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
 		<meta http-equiv="X-UA-Compatible" content="ie=edge" />
-		<title>Moved</title>
+		<title>Redirecting</title>
+		<!--
+			GitHub Pages fallback for unknown paths. The app is served from the
+			domain root (www.muslim-web.com), so this file sends visitors there
+			instead of the old /muslim-web/ project-page path.
+
+			Note: `yarn build` overwrites build/404.html with index.html (see the
+			"postbuild" script) so deep links resolve through BrowserRouter. This
+			file only applies if that step is skipped.
+		-->
+		<meta http-equiv="refresh" content="0;URL='/'" />
 	</head>
-	<body></body>
+	<body>
+		<noscript><a href="/">Open the app</a></noscript>
+	</body>
 </html>
