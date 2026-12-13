@@ -39,20 +39,15 @@ dig +short hafiz.muslim-web.com
 curl -sI http://hafiz.muslim-web.com/surah/2 | head -3
 ```
 
-## After the www certificate is issued
+## Redirect status
 
-`_redirects` currently uses a **302** to `http://www.muslim-web.com` so that
-bookmarked visitors are not shown a certificate warning while GitHub Pages is
-still serving the placeholder `*.github.io` certificate for `www`. Once
-`https://www.muslim-web.com` validates normally **and** Enforce HTTPS is on in
-the Pages settings, change the last line of `_redirects` to its permanent form:
+`_redirects` sends a permanent **301** to `https://www.muslim-web.com`, which is
+now safe: GitHub Pages issued a valid Let's Encrypt certificate for the host and
+**Enforce HTTPS** is enabled, so `http://www.muslim-web.com` also 301s to HTTPS.
 
-```
-/*  https://www.muslim-web.com/:splat  301!
-```
-
-Use 301 only after HTTPS works — browsers cache permanent redirects, so an early
-301 to `http://` would keep sending people to the insecure origin.
+Do not downgrade this rule back to `http://` — browsers cache permanent
+redirects, and an early 301 to the insecure origin would keep sending visitors
+there even after the rule changed.
 
 ## Service worker caveat
 
