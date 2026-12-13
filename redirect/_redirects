@@ -1,9 +1,0 @@
-# Legacy host redirect: hafiz.muslim-web.com -> www.muslim-web.com
-#
-# Permanent redirect. https://www.muslim-web.com has a valid Let's Encrypt
-# certificate and Enforce HTTPS is on in the Pages settings, so bookmarked
-# visitors land on the canonical host without a warning.
-#
-# Every path and query string is preserved, including assets such as
-# /qpages_1260/page583.png. See README.md for the Netlify + GoDaddy setup.
-/*  https://www.muslim-web.com/:splat  301!
