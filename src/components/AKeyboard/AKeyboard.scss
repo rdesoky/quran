@@ -2,37 +2,37 @@
 
 #AKeyboard {
 	position: absolute;
-	bottom: -$footerHeight;
+	bottom: calc(-1 * #{$footerHeight});
 	left: 0;
 	right: 0;
-	padding: 0 6px;
-	background-color: rgba(1, 1, 1);
+	padding: 0 $space6;
+	background-color: var(--keyboard-bg, rgba(1, 1, 1));
 	// margin: 0 0 12px 0;
 
 	.KeysRow {
 		display: flex;
-		gap: 1px;
+		gap: $gap2xs;
 		flex-direction: row-reverse;
-		margin: 0 auto 5px auto;
+		margin: 0 auto $marginSm auto;
 		direction: ltr;
 		max-width: 500px;
 
 		.KeyButton {
 			display: inline-block;
 			position: relative;
-			border: solid 1px silver;
-			border-radius: 5px;
+			border: solid 1px $borderSilver;
+			border-radius: $radiusMd;
 			// flex-grow: 1;
 			text-align: center;
 			width: 10%;
 			// margin: 1px;
-			height: 35px;
-			line-height: 25px;
+			height: $btnHeightLg;
+			line-height: $btnHeightSm;
 			cursor: default;
 			overflow: hidden;
 
 			&.typed {
-				background: #444;
+				background: $surfaceBgCard;
 				transform: scaleY(1.3) scaleX(1.1);
 				z-index: 3;
 			}
@@ -71,10 +71,10 @@
 
 			.KeyLatinChar {
 				position: absolute;
-				font-size: 9px;
-				left: 3px;
-				bottom: -5px;
-				color: #777;
+				font-size: $fontSize2xs;
+				left: $space3;
+				bottom: calc(-1 * #{$space5});
+				color: $textDim;
 			}
 		}
 	}
